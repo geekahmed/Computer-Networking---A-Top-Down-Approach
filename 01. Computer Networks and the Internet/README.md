@@ -77,7 +77,7 @@
 -  List four access technologies. Classify each one as home access, enterprise access, or wide-area wireless access.
 	- Home access: Ethernet LAN, Digital Subscriber Line over telephone line, and Cable internet access.
 	- Enterprise access: Ethernet, WI-FI.
-	- Wide-are Wireless access: 4G, 5G.
+	- Wide-area Wireless access: 4G, 5G.
 - Is HFC transmission rate dedicated or shared among users? Are collisions possible in a downstream HFC channel? Why or why not?
 	- Shared.
 	- On the downstream channel, all packets emanate from a single source, namely, the head end. Thus, there are no collisions in the downstream channel.
